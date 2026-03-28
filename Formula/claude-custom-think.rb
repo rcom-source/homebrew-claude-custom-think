@@ -2,7 +2,7 @@ class ClaudeCustomThink < Formula
   desc "Custom thinking indicators for Claude Code CLI"
   homepage "https://github.com/rcom-source/Claude-Custom-Think"
   url "https://github.com/rcom-source/Claude-Custom-Think/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "PLACEHOLDER_UNTIL_RELEASE"
+  sha256 "c8fd437a07fd8e93157689695d1457d52e3ca113770601680e0d5ca2afa7e146"
   license "MIT"
 
   depends_on "node"
